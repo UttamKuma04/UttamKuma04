@@ -1,6 +1,7 @@
 # Uttam Kumar
 
 **Backend engineer** — Django · DRF · PostgreSQL · Redis · Celery · AWS
+
 Final-year B.Tech in Industrial Internet of Things, University School of Automation & Robotics, GGSIPU Delhi
 
 I build production-grade backend systems: uptime and monitoring platforms, asynchronous data pipelines, and LLM-backed services. Most of what I write runs in production — containerised, deployed behind CI, and instrumented well enough to catch problems before users report them.
