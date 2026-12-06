@@ -1,12 +1,35 @@
-# Uttam Kumar
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2DD4BF&height=200&section=header&text=Uttam%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Python%20%C2%B7%20Django%20%C2%B7%20DRF%20%C2%B7%20AWS&descAlignY=58&descSize=16&descColor=CCFBF1" />
 
-**Backend engineer** — Django · DRF · PostgreSQL · Redis · Celery · AWS
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=14B8A6&background=FFFFFF00&center=true&vCenter=true&width=700&lines=Production-grade+backends+that+stay+up;Django+%C2%B7+DRF+%C2%B7+PostgreSQL+%C2%B7+Redis+%C2%B7+Celery;Async+pipelines%2C+LLM+services%2C+observability;Currently+building+PingBEAT" alt="What I do" />
+</p>
 
-Final-year B.Tech in Industrial Internet of Things, University School of Automation & Robotics, GGSIPU Delhi
+<p align="center">
+  <a href="https://uttamkumar.online"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/uttam-kumar-ab5b78235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Uttamraj5050@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://pingbeat.in"><img src="https://img.shields.io/badge/PingBEAT-14B8A6?style=for-the-badge&logo=statuspage&logoColor=white" alt="PingBEAT" /></a>
+  <img src="https://komarev.com/ghpvc/?username=UttamKuma04&style=for-the-badge&color=0F766E&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-I build production-grade backend systems: uptime and monitoring platforms, asynchronous data pipelines, and LLM-backed services. Most of what I write runs in production — containerised, deployed behind CI, and instrumented well enough to catch problems before users report them.
+---
 
-Currently building **[PingBEAT](https://pingbeat.in)**, a self-hosted uptime and API monitoring platform.
+## Who am I?
+
+```python
+class UttamKumar:
+    role       = "Backend Engineer"
+    education  = "B.Tech, Industrial IoT @ USAR, GGSIPU Delhi (2026)"
+    experience = ["Growth for Impact - backend & data", "CreditXchange.AI - AI & backend"]
+    stack      = ["Python", "Django", "DRF", "PostgreSQL", "Redis", "Celery", "AWS"]
+    building   = "PingBEAT - self-hosted uptime & API monitoring"
+    focus      = "systems that stay up: observability, queues, clean pipelines"
+
+    def ship(self):
+        return "containerised, behind CI, instrumented before users complain"
+```
+
+I build production-grade backend systems: uptime and monitoring platforms, asynchronous data pipelines, and LLM-backed services. Most of what I write runs in production.
 
 ---
 
@@ -38,24 +61,80 @@ Fintech. Backend services and LLM integrations.
 
 ---
 
-## Skills
+## Tech stack
 
-| Area | Tools and practices |
-| --- | --- |
-| **Languages** | Python, JavaScript, TypeScript, SQL, PHP, HTML/CSS |
-| **Backend** | Django, Django REST Framework, Django Channels, Celery, Redis, REST API design, JWT authentication, WebSockets, WebRTC signalling, rate limiting, caching and invalidation, asynchronous task pipelines, background workers |
-| **Frontend** | React, Vite, TypeScript, React Query, Material UI, Django templates, responsive HTML/CSS |
-| **Data** | PostgreSQL, MySQL, SQLite, Supabase, schema design, migrations, ETL and CSV pipelines, pandas, data validation, audit logging, multi-tenant caching |
-| **AI and automation** | LangChain, Groq and other LLM APIs, prompt-based classification, OCR, pdfplumber, sentence-transformers, Playwright, Selenium, Streamlit, scheduled scraping pipelines |
-| **Infrastructure** | Docker, Docker Compose, Kubernetes, AWS (EC2, S3), Nginx, Caddy, Let's Encrypt, GitHub Actions CI/CD, Vercel, Render, health checks, environment-driven configuration, production hardening |
-| **Domains** | Observability and uptime monitoring, fintech and algorithmic trading (Binance, Delta Exchange, Angel One SmartAPI), healthcare, ESG and climate data, e-commerce, real-time communication |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,js,ts,react,vite,html,css,php&theme=dark" alt="Languages and frameworks" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,redis,docker,kubernetes,aws,nginx,githubactions,vercel,linux&theme=dark" alt="Data and infrastructure" />
+</p>
+
+**Backend** &nbsp;
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Django%20REST-A30000?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+<img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+
+**Data** &nbsp;
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/ETL%20pipelines-0F766E?style=flat-square" />
+<img src="https://img.shields.io/badge/Audit%20logging-0F766E?style=flat-square" />
+
+**AI & automation** &nbsp;
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/OCR-0F766E?style=flat-square" />
+<img src="https://img.shields.io/badge/sentence--transformers-0F766E?style=flat-square" />
+
+**Domains** &nbsp;
+<img src="https://img.shields.io/badge/Observability-14B8A6?style=flat-square" />
+<img src="https://img.shields.io/badge/Algorithmic%20trading-14B8A6?style=flat-square" />
+<img src="https://img.shields.io/badge/Healthcare-14B8A6?style=flat-square" />
+<img src="https://img.shields.io/badge/ESG%20%26%20climate%20data-14B8A6?style=flat-square" />
+<img src="https://img.shields.io/badge/E--commerce-14B8A6?style=flat-square" />
 
 ---
 
-## Education
+## GitHub stats
 
-**B.Tech, Industrial Internet of Things** — University School of Automation & Robotics, Guru Gobind Singh Indraprastha University, Delhi · expected 2026
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UttamKuma04&show_icons=true&hide_border=true&bg_color=00000000&title_color=0D9488&text_color=64748B&icon_color=14B8A6&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UttamKuma04&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0D9488&text_color=64748B" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UttamKuma04&hide_border=true&background=00000000&stroke=0D9488&ring=14B8A6&fire=F97316&currStreakLabel=0D9488&sideLabels=64748B&dates=64748B&currStreakNum=14B8A6&sideNums=14B8A6" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=UttamKuma04&bg_color=00000000&color=0D9488&line=14B8A6&point=0F766E&area=true&hide_border=true" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=UttamKuma04&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
+</p>
 
 ---
 
-Based in New Delhi, India · [pingbeat.in](https://pingbeat.in)
+## Contribution graph
+
+<p align="center">
+  <img width="98%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/UttamKuma04/UttamKuma04/output/snake.svg" />
+</p>
+
+---
+
+<p align="center">
+  <i>Based in New Delhi, India — open to backend engineering roles.</i>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,100:0F766E&height=120&section=footer" />
