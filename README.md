@@ -64,7 +64,7 @@ Fintech. Backend services and LLM integrations.
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,js,ts,react,vite,html,css,php&theme=dark" alt="Languages and frameworks" />
+  <img src="https://skillicons.dev/icons?i=python,django,js,ts,react,vite,html,css,php&theme=dark" alt="Languages and frameworks" />
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,redis,docker,kubernetes,aws,nginx,githubactions,vercel,linux&theme=dark" alt="Data and infrastructure" />
@@ -107,20 +107,21 @@ Fintech. Backend services and LLM integrations.
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=UttamKuma04&show_icons=true&hide_border=true&bg_color=00000000&title_color=0D9488&text_color=64748B&icon_color=14B8A6&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=UttamKuma04&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0D9488&text_color=64748B" alt="Top languages" />
+  <img width="78%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UttamKuma04&theme=github_dark" alt="Profile summary" />
+</p>
+
+<p align="center">
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=UttamKuma04&theme=github_dark" alt="Repositories per language" />
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=UttamKuma04&theme=github_dark" alt="Most committed language" />
+</p>
+
+<p align="center">
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=UttamKuma04&theme=github_dark" alt="Contribution stats" />
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=UttamKuma04&theme=github_dark&utcOffset=5.5" alt="Productive time" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=UttamKuma04&hide_border=true&background=00000000&stroke=0D9488&ring=14B8A6&fire=F97316&currStreakLabel=0D9488&sideLabels=64748B&dates=64748B&currStreakNum=14B8A6&sideNums=14B8A6" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=UttamKuma04&bg_color=00000000&color=0D9488&line=14B8A6&point=0F766E&area=true&hide_border=true" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=UttamKuma04&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
 </p>
 
 ---
